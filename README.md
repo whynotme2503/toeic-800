@@ -7,7 +7,7 @@ Web tự học TOEIC Listening và Reading bằng tiếng Việt, mỗi ngày 2 
 - Lộ trình 60 ngày: mỗi ngày ghi rõ từ vựng, ngữ pháp, part cần luyện và số phút. Dời lịch được khi bận, chừa sẵn 5 ngày Tết 2027.
 - 4.163 từ có phiên âm: 840 từ học kỹ theo 42 chủ đề, 2.316 từ nền và 1.007 từ hay gặp trong TOEIC để lọc nhanh. Ôn lặp lại ngắt quãng.
 - Rê chuột (hoặc chạm trên điện thoại) vào từ tiếng Anh để xem phiên âm và nghĩa, bấm lưu để ôn.
-- Học chắc từ vựng: 20 đến 120 từ mỗi ngày, mỗi từ phải qua 5 kiểu (nhìn chọn nghĩa, nghe chọn từ, nghe chọn nghĩa, nhìn nghĩa gõ từ, nghe gõ từ). Sai thì gặp lại tới khi đúng.
+- Học chắc từ vựng: học hết từ của ngày (ngày 1 là 126 từ), từ đã biết chỉ gõ kiểm tra, mỗi từ phải qua 5 kiểu (nhìn chọn nghĩa, nghe chọn từ, nghe chọn nghĩa, nhìn nghĩa gõ từ, nghe gõ từ). Sai thì gặp lại tới khi đúng.
 - 42 bộ dịch câu và dịch đoạn theo đúng chủ đề từ trong ngày.
 - 40 bài ngữ pháp cơ bản theo thứ tự chủ điểm của Essential Grammar in Use (bản 4, 115 unit), 480 câu điền và dịch. Lời giảng và bài tập tự soạn.
 - 29 bài ngữ pháp Part 5, 348 câu.
@@ -35,6 +35,7 @@ Nút nhờ Claude chấm câu dịch, nói thay gõ và lưu tiến độ theo t
 | `ipa.js` | Phiên âm |
 | `basic.js` | 40 bài ngữ pháp cơ bản |
 | `trans.js` | Dịch câu và dịch đoạn |
+| `explain.js` | Phần giảng kỹ, lỗi hay mắc và nghĩa tiếng Việt của câu ngữ pháp |
 | `grammar.js` | Ngữ pháp Part 5 |
 | `practice.js` | Bài luyện theo part |
 | `more.js` | Câu hỏi luyện thêm cho các phòng kỹ năng |
