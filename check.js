@@ -1,7 +1,7 @@
 // Chạy: node check.js. Kiểm tra dữ liệu: số lượng, định dạng, đáp án trùng, trích dẫn trong lời giải.
 const fs=require('fs'),path=require('path');
-const src=['vocab','dict','ipa','grammar','practice','more','plan'].map(f=>fs.readFileSync(path.join(__dirname,f+'.js'),'utf8')).join('\n');
-const g=new Function(src+';return{DICT_NGSL,DICT_TSL,DICT_MORE,IRREG,VOCAB_RAW,IPA,GRAMMAR,P1,P2,P3,P4,P6,P7,DICT,G2,PARA,PAIRS,PLAN}')();
+const src=['vocab','dict','ipa','grammar','basic','trans','practice','more','plan'].map(f=>fs.readFileSync(path.join(__dirname,f+'.js'),'utf8')).join('\n');
+const g=new Function(src+';return{BASIC,TRANS,DICT_NGSL,DICT_TSL,DICT_MORE,IRREG,VOCAB_RAW,IPA,GRAMMAR,P1,P2,P3,P4,P6,P7,DICT,G2,PARA,PAIRS,PLAN}')();
 let bad=0,total=0;const fail=(...a)=>{bad++;console.log('LỖI',...a)};
 const norm=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const q=(name,text,n,body)=>text.trim().split('\n').forEach((l,i)=>{total++;const p=l.split('|'),o=p.slice(1,-1);
@@ -14,6 +14,10 @@ for(const[k,n]of[['P3',3],['P4',3],['P6',4],['P7',0]])g[k].forEach((x,i)=>{q(k+'
 const seen=new Set();let w=0,t=0;for(const l of g.VOCAB_RAW.trim().split('\n')){if(l[0]==='#'){t++;continue}w++;const p=l.split('|');if(p.length!==4)fail('từ',l);if(seen.has(p[0]))fail('từ trùng',p[0]);seen.add(p[0]);if(!g.IPA[p[0]])fail('thiếu phiên âm',p[0]);if(!new RegExp('\\b'+p[0]+'(s|es|d|ed|ing)?\\b','i').test(p[3]))fail('cụm không chứa từ',l)}
 if(g.PLAN.length!==60)fail('số ngày',g.PLAN.length);if(w!==t*20)fail('số từ',w,t);
 [g.PARA,g.PAIRS].forEach(x=>{const r=x.trim().split('\n').map(l=>l.split('|'));r.forEach(a=>{if(a.length!==2||a[0]===a[1])fail('cặp',a)});if(new Set(r.map(a=>a[1])).size!==r.length)fail('cặp trùng vế phải')});
+let bx=0,unit=0;g.BASIC.forEach((b,i)=>{const[a,z]=b.u.split('-').map(Number);if(a!==unit+1)fail('bỏ sót unit trước bài',i+1);unit=z||a;if(!g.GRAMMAR[b.g-1])fail('bài Part 5 không có',i+1);
+ const x=b.x.trim().split('\n'),d=b.d.trim().split('\n');if(x.length!==8||d.length!==4)fail('số câu bài cơ bản',i+1);x.forEach(l=>{const p=l.split('|');if(p.length!==3||(p[0].match(/___/g)||[]).length!==1||p.some(y=>!y.trim()))fail('câu điền',i+1,l)});d.forEach(l=>{if(l.split('|').length!==2)fail('câu dịch',i+1,l)});bx+=12;});
+if(unit!==115)fail('chưa phủ hết unit',unit);if(g.TRANS.length!==t)fail('số bộ dịch',g.TRANS.length);g.TRANS.forEach((x,i)=>{const r=x.s.trim().split('\n');if(r.length!==5||x.p.length!==2||r.some(l=>l.split('|').length!==2))fail('bộ dịch',i+1)});
+console.log(`${g.BASIC.length} bài ngữ pháp cơ bản, ${bx} câu điền và dịch. ${g.TRANS.length} bộ dịch câu và đoạn.`);
 const core=seen.size,all=new Set(seen);for(const k of['DICT_NGSL','DICT_TSL','DICT_MORE'])for(const x of g[k].split(';')){const i=x.indexOf(':'),a=x.slice(0,i),v=x.slice(i+1);if(i<1||!v.trim())fail('từ điển',x);if(all.has(a))fail('từ điển trùng',a);all.add(a);if(!g.IPA[a])fail('thiếu phiên âm',a);}
 if(g.DICT_NGSL.split(';').length!==2316||g.DICT_TSL.split(';').length!==1007)fail('số từ nền thay đổi, tiến độ đã lưu sẽ lệch');
 for(const x of g.IRREG.split(';'))if(!all.has(x.split('>')[1]))fail('dạng bất quy tắc trỏ sai',x);
