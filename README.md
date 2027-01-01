@@ -13,6 +13,8 @@ Web tự học TOEIC Listening và Reading bằng tiếng Việt, mỗi ngày 2 
 - 29 bài ngữ pháp Part 5, 348 câu.
 - Bài luyện Part 1, 2, 3, 4, 6, 7 và chép chính tả, có lời giải.
 - Bốn phòng luyện riêng: từ vựng, ngữ pháp, nghe, đọc. Web tự ghi lại dạng hay sai và tạo bài đúng chỗ yếu.
+- Bài tập với từ từng ngày: nối từ với nghĩa (cả ngày hoặc mọi từ đã gặp), điền từ, xếp câu, dịch câu, gõ từ.
+- Phần nghe có lời thoại song ngữ từng câu và ngữ pháp trong bài.
 - Sổ lỗi, bảng điểm thi thử theo từng part, sao lưu và khôi phục tiến độ.
 
 ## Chạy trên máy
@@ -35,6 +37,8 @@ Nút nhờ Claude chấm câu dịch, nói thay gõ và lưu tiến độ theo t
 | `ipa.js` | Phiên âm |
 | `basic.js` | 40 bài ngữ pháp cơ bản |
 | `trans.js` | Dịch câu và dịch đoạn |
+| `daily.js` | 320 câu luyện theo nhóm từ của từng ngày |
+| `listen.js` | Bản dịch và ngữ pháp của Part 1 đến 4, bản dịch câu chép chính tả |
 | `explain.js` | Phần giảng kỹ, lỗi hay mắc và nghĩa tiếng Việt của câu ngữ pháp |
 | `grammar.js` | Ngữ pháp Part 5 |
 | `practice.js` | Bài luyện theo part |
