@@ -5,7 +5,8 @@ Web tự học TOEIC Listening và Reading bằng tiếng Việt, mỗi ngày 2 
 ## Có gì
 
 - Lộ trình 60 ngày: mỗi ngày ghi rõ từ vựng, ngữ pháp, part cần luyện và số phút. Dời lịch được khi bận, chừa sẵn 5 ngày Tết 2027.
-- 840 từ theo 42 chủ đề, có phiên âm, cụm từ và ôn lặp lại ngắt quãng.
+- 4.163 từ có phiên âm: 840 từ học kỹ theo 42 chủ đề, 2.316 từ nền và 1.007 từ hay gặp trong TOEIC để lọc nhanh. Ôn lặp lại ngắt quãng.
+- Rê chuột (hoặc chạm trên điện thoại) vào từ tiếng Anh để xem phiên âm và nghĩa, bấm lưu để ôn.
 - 29 bài ngữ pháp, 348 câu dạng Part 5.
 - Bài luyện Part 1, 2, 3, 4, 6, 7 và chép chính tả, có lời giải.
 - Bốn phòng luyện riêng: từ vựng, ngữ pháp, nghe, đọc. Web tự ghi lại dạng hay sai và tạo bài đúng chỗ yếu.
@@ -24,7 +25,9 @@ Tiến độ lưu trong trình duyệt. Muốn chuyển sang máy khác, dùng m
 | `index.html` | Khung trang và giao diện |
 | `app.js` | Toàn bộ chức năng |
 | `plan.js` | Lộ trình 60 ngày |
-| `vocab.js`, `ipa.js` | Từ vựng và phiên âm |
+| `vocab.js` | 840 từ theo chủ đề |
+| `dict.js` | Từ nền, từ TOEIC và từ điển tra nhanh |
+| `ipa.js` | Phiên âm |
 | `grammar.js` | Bài ngữ pháp |
 | `practice.js` | Bài luyện theo part |
 | `more.js` | Câu hỏi luyện thêm cho các phòng kỹ năng |
@@ -32,4 +35,8 @@ Tiến độ lưu trong trình duyệt. Muốn chuyển sang máy khác, dùng m
 
 ## Ghi chú
 
-Câu hỏi được soạn theo dạng đề, không lấy từ đề của ETS. TOEIC là nhãn hiệu của ETS, dự án này không liên kết với ETS. Phiên âm sinh từ CMU Pronouncing Dictionary và đã chỉnh tay.
+Câu hỏi được soạn theo dạng đề, không lấy từ đề của ETS. TOEIC là nhãn hiệu của ETS, dự án này không liên kết với ETS. Danh sách từ trong `dict.js` dựa trên New General Service List 1.2 và TOEIC Service List 1.2 (Browne, C., Culligan, B., Phillips, J., newgeneralservicelist.com), giấy phép CC BY-SA 4.0; tệp này dùng cùng giấy phép. Nghĩa tiếng Việt soạn riêng.
+
+Lộ trình do Claude thiết kế, không theo một giáo trình in sẵn. Mốc điểm chỉ để tham khảo.
+
+Phiên âm sinh từ CMU Pronouncing Dictionary và đã chỉnh tay.

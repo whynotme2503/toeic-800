@@ -1,14 +1,14 @@
 // Lộ trình 60 ngày. a = bài làm ngay trên web, x = bài ngoài web [việc, số phút], tip = lời dặn trong ngày.
 // "Bộ A" và "Bộ B" được giải thích ở trang Tài liệu.
 const PHASES = [
- {t:'Lấy lại nền', from:1, to:20, d:'Ngữ pháp cốt lõi, 360 từ đầu tiên, quen tai với Part 1 và Part 2.', goal:550},
+ {t:'Lấy lại nền', from:1, to:20, d:'Ngữ pháp cốt lõi, 360 từ chủ đề và rà lại từ nền, quen tai với Part 1 và Part 2.', goal:550},
  {t:'Đánh từng part', from:21, to:40, d:'Hết 29 bài ngữ pháp, chuyển trọng tâm sang Part 3, 4, 6, 7.', goal:700},
  {t:'Tăng tốc bằng đề full', from:41, to:60, d:'5 đề full tính giờ, chữa kỹ từng đề, ôn lại toàn bộ từ.', goal:800}
 ];
 const TARGETS = {10:450,20:550,30:630,40:700,44:730,48:750,52:780,55:800,58:820};
 const FULL = n => [`Bộ B, Test ${n}: làm trọn 200 câu trong 120 phút, không dừng, không tra từ`,120];
 const PLAN = [
-{f:'Đo trình độ đầu vào',a:['diag','p1-1'],x:[['Đọc trang Tài liệu, chuẩn bị Bộ A và Bộ B',15]],tip:'Làm bài đầu vào đúng sức, không tra từ. Điểm thấp hôm nay là chuyện bình thường vì 2-3 năm rồi bạn mới quay lại.'},
+{f:'Đo trình độ đầu vào',a:['diag','p1-1'],x:[['Đọc trang Tài liệu, chuẩn bị Bộ A và Bộ B',15]],tip:'Làm bài đầu vào đúng sức, không tra từ. Điểm thấp hôm nay là chuyện bình thường vì 2-3 năm rồi bạn mới quay lại. Hôm nay chưa làm đề TOEIC nào cả, đề full đầu tiên là ngày 10.'},
 {f:'Từ loại và tranh tả người',a:['p1-2','dict-1'],x:[['Daily Dictation, mục TOEIC Listening: chép 2 bài ngắn',25]],tip:'Chép chính tả chậm mà chắc. Nghe lại 3 đến 5 lần một câu là đúng cách, không phải dở.'},
 {f:'Trạng từ và câu hỏi Who, What',a:['p2-1'],x:[['Daily Dictation, mục TOEIC Listening: chép 2 bài ngắn',25],['Đọc to lại 10 câu Part 2 hôm nay, nhại theo giọng đọc',10]],tip:'Part 2: bắt được từ để hỏi đầu câu là đúng được hơn nửa.'},
 {f:'Đuôi từ và tranh đồ vật',a:['p1-3','dict-2'],x:[['BBC 6 Minute English: nghe 1 tập 2 lần, lần sau xem transcript',20]],tip:'Nuốt âm là lý do nghe không ra dù từ nào cũng biết. Bài chép hôm nay nhắm đúng chỗ đó.'},
